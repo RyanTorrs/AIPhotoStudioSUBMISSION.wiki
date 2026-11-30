@@ -1,1 +1,1 @@
-Welcome to the AIPhotoStudioSUBMISSION wiki!
+Welcome to the AI Photo Studio wiki!
