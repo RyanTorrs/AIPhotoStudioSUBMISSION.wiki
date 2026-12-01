@@ -5,7 +5,6 @@
 
 ## Bhushan's Generated image:
 <img width="1501" height="815" alt="Screenshot 2026-11-30 at 3 37 20 PM" src="https://github.com/user-attachments/assets/f4b3a16d-4992-4256-9b00-1ab88e8ce78f" />
-erated image:
 
 
 ### Original Image
