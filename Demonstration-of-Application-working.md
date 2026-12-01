@@ -31,6 +31,7 @@ erated image:
 # Screenshots of data stored in Database.
 <img width="1512" height="982" alt="Screenshot 2026-11-30 at 3 32 07 PM" src="https://github.com/user-attachments/assets/a3cf0380-0562-45c7-b869-a57ae56b90d4" />
 <img width="1512" height="982" alt="Screenshot 2026-11-30 at 3 34 15 PM" src="https://github.com/user-attachments/assets/03d0b125-88fc-4b7d-a221-bb59118a2cd4" />
+<img width="1498" height="899" alt="Screenshot 2026-11-30 at 4 01 07 PM" src="https://github.com/user-attachments/assets/dda58e0f-3b96-4442-a47e-39f830cb2387" />
 
 
 # Screenshots showing use of Google Gemini API for Audio and Photos.
