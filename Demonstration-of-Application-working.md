@@ -1,3 +1,7 @@
+# YouTube Video Demonstration:
+## [Video](https://youtu.be/eNXIh0-cn1U)
+
+
 # Screenshots from both team members' successful generation. 
 ## Ryan's Generated image:
 <img width="863" height="394" alt="Screenshot 2026-11-30 132118" src="https://github.com/user-attachments/assets/c7785991-ee73-4c34-8cc0-f34c7b0f3f7c" />
